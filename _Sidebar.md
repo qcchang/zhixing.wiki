@@ -1,1 +1,2 @@
-emmm....sidebar look like the page I edited just now. what the  hell is this.....orz
+emmm....sidebar look like the page named 'Home' I edited just now. what the  hell is this.....orz
+I add a new page and name 'second', and i found this sidebar no change. should not a new page has a sidebar? I was wrong.I think sidebar maybe no use for me nows.
