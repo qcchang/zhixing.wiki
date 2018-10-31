@@ -1,1 +1,1 @@
-emmm....sidebar look like the page I edit just now. what the  hell i this.....orz
+emmm....sidebar look like the page I edited just now. what the  hell is this.....orz
